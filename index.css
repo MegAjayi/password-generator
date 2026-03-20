@@ -1,0 +1,48 @@
+*,
+*::before,
+*::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+  font-size: 1.6rem;
+  line-height: 1.6;
+  max-width: 100%;
+  overflow-x: hidden;
+  background-color: #1C1C1C;
+}
+
+.mainContainer{
+ background-color: #1F2937;
+ max-width: 55rem;
+ max-height: 55rem;
+ margin-left: auto;
+ margin-right: auto;
+ /* padding-top: 2rem; */
+ padding: 20px 40px;
+
+}
+.mainHeader{
+  color: white;
+  font-size: 1rem;
+  margin-bottom: 0;
+  padding-bottom: 0;
+  margin-top: 10rem;
+}
+
+span{
+  margin-top: 0;
+  padding-top: 0;
+  color: #4ADF86;
+}
+
+.headerp{
+  margin-top: 0;
+  padding-top: 0;
+  color:  grey;
+  font-size: 1.2rem;
+}
+
