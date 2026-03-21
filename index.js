@@ -26,7 +26,9 @@ function getRandomPassWord(){
 
 function updatePassword() {
     let passwordGenEl = document.getElementById("passwordEl")
+    let passwordGenEl2 = document.getElementById("passwordE2")
     passwordGenEl.textContent = getRandomPassWord();
+    passwordGenEl2.textContent = getRandomPassWord();
     
 }
 
